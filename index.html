@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <!-- <meta charset="utf-8" /> -->
+  <meta charset="UTF-8">
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1" /> -->
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+  <title>Thiệp Cưới — Đăng & Tuyên</title>
+  <meta name="description" content="Thiệp cưới tương tác: phong bì mở thiệp, ảnh kỷ niệm, hiệu ứng hoa rơi." />
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bonheur+Royale&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bonheur+Royale&family=Charmonman:wght@400;700&family=Playwrite+AU+NSW:wght@100..400&family=Playwrite+AU+TAS:wght@100..400&family=Playwrite+GB+J:ital,wght@0,100..400;1,100..400&family=Playwrite+HU:wght@100..400&family=Playwrite+US+Trad:wght@100..400&family=Sriracha&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <audio id="myAudio">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="scene">
+    <!-- Falling petals -->
+    <div class="petals" id="petals"></div>
+
+    <!-- Envelope stage -->
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="body"></div>
+        <div class="liner"></div>
+        <div class="flap"></div>
+        <div class="letter-peek">
+          <div class="peek-names">Hải Đăng &amp; Cẩm Tuyên</div>
+          <div style="font-size:12px;color:#8d7b76; margin-bottom:15px">Trân trọng kính mời</div>
+        </div>
+        <button class="open-btn" id="openBtn" aria-label="Mở thiệp">Mở thiệp</button>
+      </div>
+    </div>
+
+    <!-- Invitation card -->
+    <article class="invitation" id="invite">
+      <section class="hero">
+        <span class="tag">Thiệp Cưới</span>
+        <h1>Hải Đăng &amp; Cẩm Tuyên</h1>
+        <div class="sub">“Yêu là cùng nhau nhìn về một hướng.”</div>
+        <div class="divider"></div>
+        <div class="reveal">
+          <p style="max-width:760px;margin:10px auto 0;line-height:1.7">
+            Chúng mình hân hạnh gửi đến <span class="invite-to"></span> lời mời tham dự Tiệc cưới của <strong class="peek-names">Đăng</strong>
+            và
+            <strong class="peek-names">Tuyên</strong>.
+            Sự hiện diện của <span class="invite-to"></span> là niềm vinh hạnh và là lời chúc phúc quý giá cho đôi bên.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-countdown" style="margin:0 16px 12px">
+        <div class="countdown-container" id="countdown">
+          <div class="time-box">
+            <div class="time-value" id="days">00</div>
+            <div class="time-label">Ngày</div>
+          </div>
+          <div class="time-box">
+            <div class="time-value" id="hours">00</div>
+            <div class="time-label">Giờ</div>
+          </div>
+          <div class="time-box">
+            <div class="time-value" id="minutes">00</div>
+            <div class="time-label">Phút</div>
+          </div>
+          <div class="time-box">
+            <div class="time-value" id="seconds">00</div>
+            <div class="time-label">Giây</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="two-col">
+        <div class="card reveal">
+          <h3>Thông tin buổi lễ</h3>
+          <p><strong>Ngày:</strong> Chủ nhật, 21 tháng 9, 2025</p>
+          <p><strong>Thời gian:</strong> 10:00 — 14:00</p>
+          <p><strong>Địa điểm:</strong> Nhà hàng Hoa Hồng – Sảnh Ruby, 123 Đường Hạnh Phúc, Q.1, Gia Lai</p>
+          <p><strong>Gợi ý gửi lời chúc:</strong> Mang theo nụ cười & câu chúc ngọt ngào! 💌</p>
+          <i style="color:#6d2f3e;">Nếu bạn chưa tới nhà mình thì <a style="color:#7e8ee7;"
+              href="https://www.google.com/maps/place/Nh%C3%A0+Xe+B%E1%BA%A3y+Nh%C3%A0n/@13.9144981,109.2047624,15.75z/data=!4m6!3m5!1s0x316f410719450525:0x8373252b6b2b38af!8m2!3d13.9213125!4d109.2091875!16s%2Fg%2F11vhw4vbdc?entry=ttu&g_ep=EgoyMDI1MDgxMS4wIKXMDSoASAFQAw%3D%3D">
+              vào đây </a> để xem bản đồ nhé!</i>
+        </div>
+
+        <div class="card reveal">
+          <h3>Lịch trình</h3>
+          <div class="timeline">
+            <div class="t-item">
+              <div class="time">09:30</div>
+              <div>Đón khách & chụp ảnh check-in</div>
+            </div>
+            <div class="t-item">
+              <div class="time">10:15</div>
+              <div>Nghi thức lễ – ra mắt hai họ</div>
+            </div>
+            <div class="t-item">
+              <div class="time">11:00</div>
+              <div>Dùng tiệc & văn nghệ</div>
+            </div>
+            <div class="t-item">
+              <div class="time">13:30</div>
+              <div>Trao quà & lời cảm ơn</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card reveal" style="margin:0 16px 12px">
+        <h3>Lời nhắn gửi</h3>
+        <p style="line-height:1.8">
+          Đám cưới là hành trình nhỏ mở ra một chặng đường dài.
+          Chúng mình mong được nắm tay bạn bè và người thân trong ngày đặc biệt này.
+          Mọi lời chúc, mọi nụ cười đều là món quà vô giá.
+        </p>
+      </section>
+
+      <!-- Gallery -->
+      <section class="reveal" aria-label="Ảnh kỷ niệm">
+        <div class="divider" style="opacity:.5"></div>
+        <div style="text-align:center;padding:10px 16px 0">
+          <h3 style="margin:0;color:#a43756">Kỷ niệm của chúng mình</h3>
+          <p style="color:#6e605b;margin:6px 0 0">Một vài khoảnh khắc ngọt ngào trước ngày về chung một nhà.</p>
+        </div>
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <!-- <section class="two-col" style="padding-bottom:10px"> -->
+      <section class="reveal" style="padding-bottom:10px">
+        <div class="card reveal " style="margin:0 16px 12px">
+          <h3>Thông tin liên hệ</h3>
+          <p><strong>Nhà gái:</strong> Cô Dâu - 0900 123 456</p>
+          <p><strong>Nhà trai:</strong> Chú rể - 0900 654 321</p>
+        </div>
+        <!-- <div class="card reveal">
+          <h3>Bản đồ (minh họa)</h3>
+          <div style="aspect-ratio:16/10;border-radius:12px;overflow:hidden;border:1px solid #f0e4df">
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g" x1="0" x2="1">
+                  <stop offset="0" stop-color="#ffe6ed" />
+                  <stop offset="1" stop-color="#fff" />
+                </linearGradient>
+              </defs>
+              <rect width="800" height="500" fill="url(#g)" />
+              <g fill="none" stroke="#e5cdd2" stroke-width="6" opacity=".9">
+                <path d="M20,380 C200,300 300,450 500,360 S760,280 780,320" />
+                <path d="M40,120 C200,180 300,80 520,160 S700,230 760,220" />
+                <path d="M100,260 Q280,220 360,280 T740,300" />
+              </g>
+              <g>
+                <circle cx="520" cy="220" r="10" fill="#c0526d" />
+                <text x="540" y="230" font-size="22" fill="#a43756" font-family="Georgia, serif">Sảnh Ruby</text>
+              </g>
+            </svg>
+          </div>
+          <p style="margin-top:10px;color:#6b5f5b">Nhấn mở trên Google Maps khi dùng bản thực tế.</p>
+        </div> -->
+      </section>
+
+      <footer class="footer">
+        <div>Rất mong được đón tiếp <span class="invite-to"></span>.</div>
+        <!-- <div class="rsvp">
+          <button class="btn" onclick="alert('Cảm ơn! Chúng mình đã ghi nhận RSVP của bạn ❤')">Xác nhận tham dự</button>
+          <button class="btn" onclick="alert('Cảm ơn bạn đã gửi lời chúc!')">Gửi lời chúc</button>
+        </div> -->
+        <div style="margin-top:14px;font-size:13px;opacity:.7">Thiết kế bởi Hoài Bảo ✨</div>
+      </footer>
+    </article>
+  </div>
+</body>
+
+</html>
